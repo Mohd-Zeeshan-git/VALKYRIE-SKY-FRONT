@@ -1,0 +1,17 @@
+# Godot 4 editor/import cache
+.godot/
+*.translation
+
+# Export output
+build/
+export/
+*.apk
+*.aab
+*.pck
+*.zip
+
+# Keystores / signing material must never be committed
+*.keystore
+*.jks
+*.p12
+keystore.properties
