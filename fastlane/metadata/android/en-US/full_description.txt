@@ -1,0 +1,11 @@
+Four activities, one squad, one save file — and no network at all.
+
+Open-Sky Archipelago: glide, grapple and sprint across nine procedural floating islands linked by energy rails. Collect sky-crystals, fight rift raiders and destroy guarded Rift Anchors while a storm ring closes in around you.
+
+Tactical hero combat: four swappable heroes — Ice Mage, Heavy Gunner, Shadow Duelist and Plasma Sniper — each with its own weapon, movement feel and signature ability. Six elemental reactions, instant pocket-building (wall, ramp, bounce pad) and a hero rig whose silhouette changes with the squad.
+
+Sky-Citadel: a 12x12 building grid between missions and a five-wave pirate raid where you defend the Sky-Core with Drone, Mech and Orbital Strike cards. Bases export as short VSKY- codes you can copy by hand.
+
+Rift Run and Rune Vault: a three-lane high-speed escape run and a 32-second crystal match puzzle that buffs weapon damage.
+
+Everything is generated in code — geometry, materials and combat sound effects — so the download is small, nothing expires and nothing is tracked. No accounts, no ads, no in-app purchases, no internet permission.

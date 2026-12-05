@@ -1,0 +1,4 @@
+First public release: archipelago exploration, four heroes with elemental
+reactions, pocket-building, Sky-Citadel base defence with shareable base codes,
+Rift Run and the Rune Vault. Fully offline, no permissions beyond the engine's
+own.
